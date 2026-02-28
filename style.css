@@ -1,0 +1,18 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-image: none, -webkit-repeating-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(15,14,14,1.00) 90.16%,rgba(16,15,15,1.00) 96.37%,rgba(16,15,15,1.00) 96.37%,rgba(9,8,8,1.00) 100%,rgba(7,6,6,1.00) 100%);
+    background-image: none, -moz-repeating-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(15,14,14,1.00) 90.16%,rgba(16,15,15,1.00) 96.37%,rgba(16,15,15,1.00) 96.37%,rgba(9,8,8,1.00) 100%,rgba(7,6,6,1.00) 100%);
+    background-image: none, -o-repeating-linear-gradient(270deg,rgba(255,255,255,1.00) 0%,rgba(15,14,14,1.00) 90.16%,rgba(16,15,15,1.00) 96.37%,rgba(16,15,15,1.00) 96.37%,rgba(9,8,8,1.00) 100%,rgba(7,6,6,1.00) 100%);
+    background-image: none, repeating-linear-gradient(180deg,rgba(255,255,255,1.00) 0%,rgba(15,14,14,1.00) 90.16%,rgba(16,15,15,1.00) 96.37%,rgba(16,15,15,1.00) 96.37%,rgba(9,8,8,1.00) 100%,rgba(7,6,6,1.00) 100%);
+    text-align: center;
+}
+canvas {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
+    text-decoration-color: white;
+}
+h1 {
+    text-align: center;
+}
